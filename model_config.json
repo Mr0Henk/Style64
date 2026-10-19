@@ -1,0 +1,29 @@
+{
+  "backbone": "text_encoder",
+  "encoder_name": "ibm-granite/granite-embedding-311m-multilingual-r2",
+  "text_pool": "attention",
+  "freeze_text_encoder": false,
+  "text_gradient_checkpointing": true,
+  "max_text_tokens": 512,
+  "mlp_layout": "chain",
+  "latent_dim": 768,
+  "z_dim": 64,
+  "dropout": 0.1,
+  "mlp_widths": [
+    768,
+    1536,
+    768,
+    384,
+    64
+  ],
+  "mlp_layerscale_init": 0.1,
+  "d_model": 768,
+  "n_heads": 12,
+  "n_layers": 4,
+  "ff_mult": 4,
+  "proj_hidden": 768,
+  "max_q_tokens": 1,
+  "max_a_tokens": 1,
+  "use_cls_token": true,
+  "input_mode": "answer_only"
+}
