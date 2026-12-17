@@ -1,0 +1,52 @@
+{
+ "book1_geroj_nashego_vremeni": {
+  "n_fragments": 336,
+  "kind": "human_book",
+  "title": "book1 — «Герой нашего времени» (Лермонтов)"
+ },
+ "book2_evgenij_onegin": {
+  "n_fragments": 278,
+  "kind": "human_book",
+  "title": "book2 — «Евгений Онегин» (Пушкин)"
+ },
+ "book3_mayakovskij": {
+  "n_fragments": 900,
+  "kind": "human_book",
+  "title": "book3 — тексты Маяковского"
+ },
+ "book4_mayakovskij_stih2": {
+  "n_fragments": 27,
+  "kind": "human_book",
+  "title": "book4 — второй стих Маяковского"
+ },
+ "ai1_chatgpt": {
+  "n_fragments": 26,
+  "kind": "machine",
+  "title": "ai1 — ChatGPT (тема 1)"
+ },
+ "ai2_chatgpt": {
+  "n_fragments": 24,
+  "kind": "machine",
+  "title": "ai2 — ChatGPT (тема 2)"
+ },
+ "ai3_yandexgpt": {
+  "n_fragments": 22,
+  "kind": "machine",
+  "title": "ai3 — YandexGPT (тема 3)"
+ },
+ "ai4_yandexgpt": {
+  "n_fragments": 21,
+  "kind": "machine",
+  "title": "ai4 — YandexGPT (тема 4)"
+ },
+ "ai5_gigachat": {
+  "n_fragments": 19,
+  "kind": "machine",
+  "title": "ai5 — GigaChat (тема 5)"
+ },
+ "ai6_gigachat": {
+  "n_fragments": 17,
+  "kind": "machine",
+  "title": "ai6 — GigaChat (тема 6)"
+ }
+}
