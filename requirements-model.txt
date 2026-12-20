@@ -1,0 +1,7 @@
+# Дополнительные зависимости полного режима (с комплектом модели Style64)
+# Устанавливать дополнительно к requirements.txt
+torch>=2.2,<3
+transformers>=4.45,<6
+tokenizers>=0.20,<0.23
+safetensors>=0.4,<1
+sentencepiece>=0.2,<1
